@@ -1,7 +1,7 @@
 # Comparação de Retorno entre Telas (Android / Java)
 
-**Nome:** Seu Nome Completo  
-**Turma:** Sua Turma
+**Nome:** Cauã Santos de Oliveira  
+**Turma:** G101662
 
 ## Descrição
 Aplicativo Android desenvolvido em Java com o objetivo de comparar duas abordagens de comunicação e retorno de dados entre Activities:
